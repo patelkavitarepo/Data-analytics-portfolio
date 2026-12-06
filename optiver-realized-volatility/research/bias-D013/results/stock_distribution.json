@@ -1,0 +1,74 @@
+[
+  {
+    "policy": "narrow",
+    "model": "M0",
+    "stocks": 482,
+    "negative_bias_stocks": 9,
+    "negative_bias_fraction": 0.01867219917012448,
+    "median_stock_bias": 0.0019062658346569166,
+    "equal_stock_bias": 0.002179462870949143,
+    "stock_bias_q10": 0.0009624907672150206,
+    "stock_bias_q90": 0.003758379189967384,
+    "fraction_stocks_accounting_for_half_underprediction": 0.35892116182572614
+  },
+  {
+    "policy": "narrow",
+    "model": "M1",
+    "stocks": 482,
+    "negative_bias_stocks": 466,
+    "negative_bias_fraction": 0.966804979253112,
+    "median_stock_bias": -0.004562870563475933,
+    "equal_stock_bias": -0.005072073519879038,
+    "stock_bias_q10": -0.008984280779576909,
+    "stock_bias_q90": -0.001912907402935049,
+    "fraction_stocks_accounting_for_half_underprediction": 0.3506224066390041
+  },
+  {
+    "policy": "narrow",
+    "model": "M2",
+    "stocks": 482,
+    "negative_bias_stocks": 450,
+    "negative_bias_fraction": 0.9336099585062241,
+    "median_stock_bias": -0.0037267849091425953,
+    "equal_stock_bias": -0.004194894293492696,
+    "stock_bias_q10": -0.00846363844914114,
+    "stock_bias_q90": -0.0007287767723559031,
+    "fraction_stocks_accounting_for_half_underprediction": 0.34232365145228216
+  },
+  {
+    "policy": "conservative",
+    "model": "M0",
+    "stocks": 482,
+    "negative_bias_stocks": 9,
+    "negative_bias_fraction": 0.01867219917012448,
+    "median_stock_bias": 0.0019062658346569166,
+    "equal_stock_bias": 0.0021794628709491427,
+    "stock_bias_q10": 0.0009624907672150206,
+    "stock_bias_q90": 0.003758379189967384,
+    "fraction_stocks_accounting_for_half_underprediction": 0.35892116182572614
+  },
+  {
+    "policy": "conservative",
+    "model": "M1",
+    "stocks": 482,
+    "negative_bias_stocks": 463,
+    "negative_bias_fraction": 0.9605809128630706,
+    "median_stock_bias": -0.004873358530095013,
+    "equal_stock_bias": -0.005494882577808677,
+    "stock_bias_q10": -0.009812344289990603,
+    "stock_bias_q90": -0.0019145244904042432,
+    "fraction_stocks_accounting_for_half_underprediction": 0.34647302904564314
+  },
+  {
+    "policy": "conservative",
+    "model": "M2",
+    "stocks": 482,
+    "negative_bias_stocks": 450,
+    "negative_bias_fraction": 0.9336099585062241,
+    "median_stock_bias": -0.004210400325175855,
+    "equal_stock_bias": -0.004810175446480818,
+    "stock_bias_q10": -0.009522087536582995,
+    "stock_bias_q90": -0.0011321390528420312,
+    "fraction_stocks_accounting_for_half_underprediction": 0.3381742738589212
+  }
+]

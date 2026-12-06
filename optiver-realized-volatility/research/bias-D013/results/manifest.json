@@ -1,0 +1,20 @@
+{
+  "stage": "D013 diagnostic-only; human approval recorded separately",
+  "code_sha256": "1c0e75e794c9c2cf6006adeb1857a49688dc8c059d5ca88c2be5efe05ba8074b",
+  "plots_code_sha256": "8416d075e60773ad033ceee5d59d0c506861be72a90d381db271c3a7b761a290",
+  "input_bundle_sha256": "40aee76a9fdd5a159e891d87903d25da0a495ae966864049f37db85f60f2893c",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "seed": 8009,
+  "bootstrap_replicates": 1000,
+  "block_lengths": [
+    20,
+    60
+  ],
+  "all_stocks_resampled_jointly": true,
+  "model_training_or_calibration": false,
+  "protected_period_loaded": false,
+  "exact_ranges_available": false,
+  "unchanged_v1_inputs_reverified": true
+}

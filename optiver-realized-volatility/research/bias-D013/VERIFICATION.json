@@ -1,0 +1,47 @@
+{
+  "independently_rebuilt_metric_records": 2970,
+  "maximum_metric_difference": 4.440892098500626e-16,
+  "all_group_loss_partitions_reconcile": true,
+  "input_and_output_hashes_verified": true,
+  "existing_D008_case_distance_checks": [
+    {
+      "stock": "PWR",
+      "origin": "2015-10-09",
+      "model": "M2",
+      "forecast": 0.027253898987616477,
+      "actual": 0.33694417480266153,
+      "signed_error": -0.30969027581504505,
+      "own7_distance": 2.763832197187062,
+      "all_input_distance": 2.763832197187062,
+      "training_rows": 487,
+      "exact_range_breach_reverified": false
+    },
+    {
+      "stock": "KMI",
+      "origin": "2015-12-04",
+      "model": "M1",
+      "forecast": 0.4064877862112596,
+      "actual": 0.08685532281743889,
+      "signed_error": 0.3196324633938207,
+      "own7_distance": 11.801126903873525,
+      "all_input_distance": 11.801126903873525,
+      "training_rows": 534,
+      "exact_range_breach_reverified": false
+    },
+    {
+      "stock": "MDLZ",
+      "origin": "2015-06-19",
+      "model": "M2",
+      "forecast": 0.018859513928494734,
+      "actual": 0.0013877866865707675,
+      "signed_error": 0.017471727241923966,
+      "own7_distance": 0.48632502731769994,
+      "all_input_distance": 0.6889283115822317,
+      "training_rows": 474,
+      "exact_range_breach_reverified": false
+    }
+  ],
+  "verifier_sha256": "64d89336a54dbbd0b7c6e628d2c8e7e4da4be19f724b376b6b8f0007eee3cf05",
+  "models_refitted": false,
+  "protected_period_loaded": false
+}

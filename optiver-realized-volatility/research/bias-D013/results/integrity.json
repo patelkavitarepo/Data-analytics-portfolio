@@ -1,0 +1,20 @@
+{
+  "bundle_manifest_sha256": "40aee76a9fdd5a159e891d87903d25da0a495ae966864049f37db85f60f2893c",
+  "verified_files": 22,
+  "prediction_grid_rows": 254520,
+  "headline_rows_per_policy": 111428,
+  "stocks": 482,
+  "evaluation_fit_records": 7712,
+  "headline_origin_min": "2015-01-02",
+  "headline_origin_max": "2015-12-23",
+  "target_end_max": "2015-12-31",
+  "zero_headline_targets": 0,
+  "maximum_saved_forecast_replay_difference": 0.0,
+  "sample_alignment": true,
+  "all_fit_labels_mature": true,
+  "all_six_headline_scores_reconciled": true,
+  "models_refitted": false,
+  "protected_period_loaded": false,
+  "exact_training_ranges": "unavailable in this bundle-only run: no verified full training histories supplied; saved fits lack extrema",
+  "standardized_distance": "max absolute saved training-scaled feature; not an exact range/OOD classification"
+}
