@@ -405,3 +405,12 @@ model implementation/training, no forecast/metric/mask/artifact changes and no
 merge. No model tests or analyses are rerun for this text-only change; formatting
 and the documentation diff are checked. Frozen D001–D006 and Project 001 remain
 unchanged. Future experiments require the lead's approval.
+
+
+## 2026-12-06 — v1.1 presentation update (AI documentation assistance)
+
+Reviewed current `main` at `ccdfb87a3d09730b0caa49c61b510ef8c7db6b06`, the merged PR #2, project READMEs, D008 design/results and saved aggregate score JSON. Inspected the existing comparison PNG and reused it unchanged. Project 001's README was inspected on its separate implementation branch without modifying it. Created an isolated `docs/stock-volatility-lab-v1.1` worktree/branch from current `main`.
+
+Added the portfolio homepage, a pointer from the legacy `Read me.md`, a recruiter-facing Project 002 overview, live link supplied by the lead, signed-bias table and accessible metric/failure explanations. Kept research paths and artifacts intact. Updated active deployment references while preserving historical records. Added a folder migration recommendation (no rename) and a separate audit proposal (no experiments). D012 records only the lead's actual scope/constraints; audit methods and proposed settings are AI recommendations awaiting approval.
+
+No source dataset or reserved-period observations were opened; no model was trained or refit; no saved forecast, metric, cleaning mask, application, dependency, configuration, workflow, or Project 001 file was changed. No Streamlit settings were accessed or altered. Historical test counts remain attributed to v1.0; model tests are not rerun for a documentation-only edit. Documentation checks and their actual outcome are recorded in the review PR.

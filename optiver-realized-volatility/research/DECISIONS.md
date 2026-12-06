@@ -313,3 +313,12 @@ evidence and the original advanced hypothesis remain preserved. No merge.
 **Human direction:** “Yeah let’s publish what we came up with and then we can continue to work on this slowly over time. We can publish this as version 1.0.”
 
 The lead approved publishing the completed, bounded Project 002 study as **version 1.0** and continuing research incrementally in future versions. The published scope remains the approved three-model daily-volatility experiment and its honest failure analysis. The advanced conditional-vulnerability/reference-stock framework remains future work, not a v1.0 result. Do not represent untested 2016–2018 results as evaluated or the internal 2015 scores as live performance. Release scope and limitations are recorded in `RELEASE_NOTES_v1.0.md`. Public Streamlit deployment is a separate step from publishing the repository and must be confirmed before claiming a live website.
+
+
+## D012 — 2026-12-06 — Lead requests v1.1 presentation and a separate audit proposal
+
+**Human direction:** review Stock Volatility Lab v1.0 and improve portfolio presentation, not research findings. Rewrite the repository homepage and Project 002 overview with actual completed-project links, one results visualization, technologies, the lead-supplied live demo (`https://xvbzr4uzzp8.streamlit.app/`), current branch/deployment references, explicit Plotly daily-price provenance, and accessible bias/metric/high-volatility limitations. Keep detailed research at its existing locations.
+
+**Authorized implementation:** documentation changes on a new pull request, a safe folder-renaming recommendation without an actual rename or deployment interruption, and a separate technical audit **proposal** covering forecast bias, log-scale back-transformation, expanded Ridge regularization and an appropriate HAR-style benchmark. The lead has not selected or approved the proposed audit methods or numerical settings.
+
+**Preservation constraints:** no change to modeling code, forecasts, saved scores, cleaning policies, reserved 2016–2018 data or Project 001; retain frozen D001–D006 and human reasoning. No experiment implementation or retraining, live-app alteration, or automatic merge. Technical recommendations and documentation wording are AI assistance, not new human empirical interpretations.

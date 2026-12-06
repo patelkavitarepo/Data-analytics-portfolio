@@ -1,3 +1,3 @@
 # Data Analytics Portfolio
 
-Finance and market data analytics projects using Python, SQL, and real-world datasets.
+The portfolio homepage is now [README.md](README.md). This file remains as a compatibility link for existing bookmarks.

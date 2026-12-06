@@ -1,17 +1,49 @@
-# Project 002 · Daily Stock Volatility Prediction and Model Failure Analysis
+# Stock Volatility Lab · Project 002
 
-**Human-led quantitative research · AI-assisted implementation.** Three trained
-models, chronological internal evaluation, quality evidence, failure analysis and
-an interactive Streamlit dashboard. The advanced stock-vulnerability/reference
-hypothesis remains a future extension, not a claim validated by this stage.
+**Daily Stock Volatility Prediction and Model Failure Analysis**
 
-Read the [actual results and failures](research/forecast-D008/RESULTS.md) before
-drawing conclusions. Only **2013–2015** enters modeling. **2016–2018 remains
-reserved for separately approved evaluation.** Project 001 is unchanged; no merge.
+Human-led research · AI-assisted implementation. **v1.1 presentation update; research/models remain v1.0.**
+
+Can stock-specific models improve on a simple historical-volatility forecast—and where do they fail? This completed quantitative research project compares a historical baseline with two Ridge models, forecasts the next **five trading sessions**, and makes data-quality decisions, metric tradeoffs and failure cases inspectable.
+
+**[Open the live dashboard](https://xvbzr4uzzp8.streamlit.app/)** · [Full results](research/forecast-D008/RESULTS.md) · [Human decisions](research/DECISIONS.md) · [v1.1 change notes](RELEASE_NOTES_v1.1.md)
+
+**Technologies:** Python · pandas · NumPy · scikit-learn (Ridge) · Streamlit · Plotly · PyArrow/Parquet · pytest.
+
+**Data:** Plotly's historical **daily stock OHLCV prices**, from [`all_stocks_5yr.csv`](https://github.com/plotly/datasets/blob/0c447c47b757ad74edecab31f0d72f849d2e67c2/all_stocks_5yr.csv). This is **not Optiver intraday competition data**. The legacy folder name records the project's original direction; [the source decision](research/DECISIONS.md#d002--2026-11-09--daily-data-pilot-approval-human-supplied) and [archived Optiver foundation](README_OPTIVER_FOUNDATION.md) preserve that history. Modeling uses only **2013–2015**; **2016–2018 remains reserved** for separately approved evaluation.
+
+## Results at a glance
+
+Actual **2015 internal evaluation**, on the same **111,428 stock-date observations across 482 stocks** for every model and both cleaning policies. Lower errors are better.
+
+![2015 internal results: stock-specific Ridge has the lowest RMSPE; stock plus market has the lowest MAE and RMSE under both cleaning policies.](research/forecast-D008/results/model-comparison.png)
+
+The chart shows RMSPE as **percent**; the table shows its **ratio** (0.5688 = 56.88%). MAE/RMSE and bias are unannualized five-session volatility **percentage points**, not stock-return or dollar errors.
+
+| Conservative cleaning | RMSPE ↓ | MAE, pp ↓ | RMSE, pp ↓ | Signed bias, pp |
+| --- | ---: | ---: | ---: | ---: |
+| M0 · 20-session historical volatility | 0.8774 | 1.3722 | 2.0146 | +0.2188 |
+| M1 · Stock-specific Ridge | 0.5688 | 1.1973 | 1.8995 | −0.5454 |
+| M2 · Stock + broad-market Ridge | 0.5765 | 1.1865 | 1.8714 | −0.4761 |
+
+Both learned models improve overall internal errors versus M0. M1's RMSPE is **35.2% lower** than M0's. M2 has lower MAE/RMSE than M1 but higher RMSPE; the documented paired uncertainty intervals span zero, so these point differences do not establish a reliable benefit from market features. [Both policies, coverage and uncertainty](research/forecast-D008/RESULTS.md).
+
+## Bias, metric tradeoffs and high-volatility failures
+
+- **Forecast bias:** `mean(forecast − actual)`. Negative values mean average underprediction. M1/M2 underpredict on average on this sample; M0 overpredicts on average. These averages can conceal large errors in both directions. Both Ridge models fit log volatility and exponentiate without a back-transformation correction; this is a limitation, **not proof of the cause of their bias**.
+- **RMSPE** squares errors relative to actual volatility, giving very quiet outcomes substantial weight. **MAE** measures average absolute misses in volatility units. **RMSE** uses the same units but penalizes large absolute misses more strongly. For M2, the smallest 1% of actual targets contribute **23.68% of squared percentage loss**, versus **1.26% of absolute loss**. No small positive target is removed. [Metric explanation and evidence](research/forecast-D008/RESULTS.md#why-rmspe-and-absolute-errors-disagree).
+- **High-volatility failures:** for actual targets above the 2014 tuning-period 90th percentile (15,311 evaluation rows), M0/M1/M2 RMSE is **3.7986 / 4.3999 / 4.3142 pp**. Both learned models are worse than the baseline in this band on **all three error metrics**. The band uses the eventual outcome and is a retrospective diagnostic, not an available forecast-time warning.
+- **Concrete failures:** PWR's October 9 M2 forecast was **2.7254%**, versus **33.6944%** actual five-session variation; KMI's December 4 M1 forecast was **40.6488%**, versus **8.6855%** actual. These illustrate underprediction and extrapolation/overprediction. [Retained cases and quote/event evidence](research/forecast-D008/RESULTS.md#actual-retained-failure-cases).
+
+**What this demonstrates:** a reproducible end-to-end research workflow with chronological evaluation, transparent cleaning comparisons and model failure analysis. It does not establish future accuracy, profitable trading or the advanced reference-stock hypothesis. The short history, previously explored 2015 period, overlapping targets, survivorship, uncertain corporate-action adjustments and retrospective masks limit the evidence. More diverse stress examples and ineffective use of historical information are the [lead's hypotheses](research/DECISIONS.md#d010--2026-11-10--human-interpretation-of-d008-and-future-questions), not proven causes.
 
 ## Open the dashboard
 
-Python 3.11 or 3.12, from the repository root:
+**Live:** [Stock Volatility Lab](https://xvbzr4uzzp8.streamlit.app/) — open this HTTPS link in Safari on an iPad. It displays saved historical results, not current market predictions. Physical iPad/Safari verification is not claimed.
+
+Explore stock/date/model/policy filters, predicted-versus-actual charts, quarterly results, metric disagreements, retained failures, coverage and CSV exports. Full-study scores remain visible independently of filters. The included results bundle needs no Kaggle account, credentials, raw download or retraining.
+
+To run locally with Python 3.11 or 3.12, from the repository root:
 
 ```bash
 cd optiver-realized-volatility
@@ -22,49 +54,19 @@ python -m pip install -r requirements.txt
 python -m streamlit run forecast_app.py
 ```
 
-The verified results bundle is included. **No Kaggle account, credentials, raw
-download or retraining is needed to open it.** Paths resolve relative to the app
-file, including when launched from another directory. No synthetic fallback is used.
-
-Explore stock/date/model/policy filters, actual-versus-predicted charts, quarterly
-results, RMSPE/absolute-loss disagreement, small-target concentration, failure
-return paths, coverage, fit provenance and CSV downloads. Full-study scores stay
-visible independently of filters. All compared models use identical observations.
-
-For Streamlit Community Cloud:
+### Current deployment references
 
 | Setting | Value |
 | --- | --- |
-| Repository | `patelkavitarepo/Data-analytics-portfolio` |
-| Branch | `feat/002-optiver-research` |
-| Main file | `optiver-realized-volatility/forecast_app.py` |
-| Python | 3.11 or 3.12 |
+| GitHub repository | `patelkavitarepo/Data-analytics-portfolio` |
+| Published source branch | `main` (PR #2 is already merged) |
+| Forecast dashboard entrypoint | `optiver-realized-volatility/forecast_app.py` |
+| Python supported by project | 3.11 or 3.12 |
+| Live URL supplied by the project lead | https://xvbzr4uzzp8.streamlit.app/ |
 
-Requirements and results are in the app directory. Once published, open its HTTPS
-`streamlit.app` URL in iPad Safari. A cloud machine's localhost is not reachable
-from a separate iPad. Hosting is prepared; no public deployment URL is invented
-and no account deployment is claimed. Original `app.py` is the preserved Optiver
-exploration UI: use **forecast_app.py** for this completed daily project.
+These are the current repository launch references, not a claim that private Streamlit deployment settings were inspected. This documentation-only update uses a separate branch and does not change the deployment, app files, requirements, bundle or runtime paths. Original `app.py` remains the archived Optiver exploration UI; use **forecast_app.py** for this daily-stock project. Paths resolve relative to the app file.
 
-## Actual 2015 common-sample results
-
-**111,428 observations / 482 stocks**. RMSPE is a ratio; MAE/RMSE are unannualized
-five-session volatility percentage points (1 pp = 0.01 variation).
-
-| Conservative cleaning | RMSPE ↓ | MAE, pp ↓ | RMSE, pp ↓ |
-| --- | ---: | ---: | ---: |
-| M0 · Historical volatility | 0.8774 | 1.3722 | 2.0146 |
-| M1 · Stock-specific Ridge | 0.5688 | 1.1973 | 1.8995 |
-| M2 · Stock + market Ridge | 0.5765 | 1.1865 | 1.8714 |
-
-Market inputs improve point-estimate MAE/RMSE versus M1 while worsening RMSPE.
-The smallest 1% of actual targets contribute 23.68% of M2's squared percentage
-loss but 1.26% of absolute loss. **No small positive target is removed.** Both
-Ridge models perform worse than the baseline in the highest realized-volatility
-band. Read the full report for both masks, uncertainty and retained failures;
-these internal scores are not untouched-holdout or live-performance claims.
-
-![Measured comparison](research/forecast-D008/results/model-comparison.png)
+**Keep the existing folder and entrypoint for now.** The [safe folder-renaming proposal](FOLDER_MIGRATION_PLAN.md) explains a separately reviewed migration with compatibility paths and rollback. No folder is renamed in v1.1.
 
 ## Method and leakage controls
 
@@ -166,13 +168,16 @@ Python 3.11/3.12; its current result is separate from local checks.
 
 ## Preserved research and authorship
 
+[Presentation changes](RELEASE_NOTES_v1.1.md) · [Folder migration proposal](FOLDER_MIGRATION_PLAN.md) · [Technical audit proposal — not implemented](TECHNICAL_AUDIT_PROPOSAL.md)
+
 - [Human decisions](research/DECISIONS.md) retain hypotheses, interpretations,
   approvals and D008/D009 scope/training authorization.
 - [AI implementation log](research/IMPLEMENTATION.md) separates implementation,
   recommendations, actual checks and limitations from human contributions.
 - D001–D006 is frozen at `db4d868a46e7436afcfb41668fcf229a7860d978`, tag
   `research-d001-d006-freeze`; findings, code, masks and evidence remain intact.
-- [D003 ledger](research/cleaning-D003/README.md),
+- [Daily-data quality investigation](research/daily-quality/README.md),
+  [D003 ledger](research/cleaning-D003/README.md),
   [D004 evidence](research/declines-D004/README.md),
   [D005 CVR proposal](research/CVR-D005/README.md) and
   [D006 feasibility](research/feasibility-D006/README.md) remain accessible.
