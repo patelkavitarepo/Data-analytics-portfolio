@@ -1,0 +1,28 @@
+{
+  "local_diagnostic_tests_passed": 21,
+  "local_test_command": "python -m pytest -q tests/test_bias_diagnostics.py",
+  "python": "3.12.14",
+  "pytest": "8.4.2",
+  "local_test_elapsed_seconds": 19.17,
+  "local_markdown_links": 28,
+  "heading_anchors": 1,
+  "original_tracked_blobs_unchanged": 189,
+  "existing_logs_append_only": true,
+  "diagnostic_outputs_hash_verified": true,
+  "source_hashes_match_manifests": true,
+  "repeated_run_identical_shared_tables_and_charts": 14,
+  "complete_milestones": 5,
+  "total_milestones": 5,
+  "completion_percent": 100,
+  "milestone_deliverables": [
+    "integrity/alignment and exact-range feasibility",
+    "stock/quarter/origin-context evidence",
+    "outcome and standardized-distance evidence; exact ranges unavailable",
+    "loss decompositions and dependence-aware uncertainty",
+    "reproducible report, six figures, tests and independent verification"
+  ],
+  "human_interpretation": "pending",
+  "causal_conclusions_recorded": false,
+  "models_refitted": false,
+  "protected_period_loaded": false
+}

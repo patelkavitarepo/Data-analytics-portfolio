@@ -338,3 +338,12 @@ The lead approved publishing the completed, bounded Project 002 study as **versi
 **Authorization at this checkpoint:** prepare a concise diagnostic plan for approval, using a separate research branch with milestone-based progress updates. Do not begin implementation until the lead approves the plan. No retraining, recalibration, metric changes, new benchmark, deployment alteration or automatic merge. Preserve v1.0 results, frozen research and the reserved 2016–2018 period.
 
 **Status:** [the D013 plan](bias-D013/PLAN.md) contains AI-proposed methods and a training-range evidence limitation identified through code/provenance inspection. Its settings, fallback diagnostics and implementation are **not yet approved**. No new diagnostic result, cause of bias or human empirical interpretation is recorded here.
+
+
+### D013 approval — 2026-12-06 — Authorize saved-forecast diagnostics
+
+**Human direction:** “I approve the D013 Forecast Bias Investigation diagnostic plan as documented in PR #20.” The lead authorized implementation, integrity/sample/range-feasibility checks, stock/quarter/origin-market diagnostics, extreme-outcome and distance evidence, existing-error decompositions, reproducible figures/tests and a report for the lead's interpretation. Milestone completion percentages must reflect verified deliverables.
+
+**Explicit range fallback:** if exact historical training ranges cannot be verified, disclose the limitation and continue the remaining analyses without inventing values or downloading replacement data. Preserve v1.0 forecasts, models, cleaning and published results, frozen research, the live application and reserved 2016–2018. No retraining, recalibration, expanded grid, HAR or automatic merge. Correlation and error concentration are not causal proof.
+
+**Interpretation status:** present the completed empirical diagnostics first; the lead will develop an interpretation before any conclusions or model changes are recorded/proposed. No D013 human interpretation has yet been supplied. AI-generated descriptive tables and technical verification do not constitute the lead's scientific conclusions.

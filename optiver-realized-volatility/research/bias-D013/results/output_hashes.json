@@ -1,0 +1,19 @@
+{
+  "bias-uncertainty.png": "1a03e0fe52c6f53cda1deaabe2ff9b1477e8dd6e2abc61e374546d7db709846d",
+  "context_contrasts.json": "c55aca245b71531b7b06365b1a3a0795bf04251a53f8e86db83927773978ea0a",
+  "distance-evidence.png": "6630b056472d749b2969f6e45f8eb2fbdc9960887e9045b7c5c64e1bee8c855c",
+  "distance.json": "dfb12400e89f401e046f43b741f092b72417dc7e476e64ef442ee1e38982e742",
+  "integrity.json": "ac6058d6c76d7268d59a89d147697c706c4a8c9566146e4b1de564722a43ddec",
+  "leave_one_block_out.json": "7410a66ab594c12e3b5c5114c561fa4475e06ba7560c1d32c0739772f086c139",
+  "manifest.json": "0ad82e8186435e54b00ccd59b8a9660c27a728dd60b7a7021f5bb82ec08ecd09",
+  "metrics.json": "3c136f92db4b49e516fd2bebffc86b6505fc3b083d80a7b9f97086608b0ac159",
+  "nonoverlap.json": "7d965d3c00d2aef1d822deadcc6721ac0af46f1a2b5e524fbac177ed3f2f5598",
+  "origin-context.png": "e867618aeebf2be9aae5088791bc381bc4397e9d40ad337ab9800fd083f0988b",
+  "outcome-contributions.png": "3da5aa714620d4a171eda7afac70e98cb0459265467f2c21a512e1f06d6f86e2",
+  "paired_differences.json": "dae23e323033a6974e77de3af7ecc86dc0dfcd22a87f6604d1d086329c12784d",
+  "quarter-context.png": "8684fbfa8a9d1d9baaffdb7e0cdf552066f37b45c5639bfa96bee6a62dcca010",
+  "stock-bias.png": "0a8e86812865b0b4d31f9e5d6f3ee1566af60fb3ea400d72dbc9bc480684d61e",
+  "stock_distribution.json": "0195c65aa16e1326d2de63288f2de8f3d0a3a213470031f4f6198a715fd76bc8",
+  "stocks.json": "9b5b33a4b24dc1c3dc260f1315be920a1451800c426cb2fbdc5f5b3b8d3f6e36",
+  "uncertainty.json": "358a24a429e8526c84214a757e9c5aa35525dfa1e22824ffb83dfb7788b03baf"
+}

@@ -1,5 +1,7 @@
 # D013 — Forecast Bias Investigation: proposed diagnostic plan
 
+**Historical status:** the lead subsequently approved this plan, as documented in PR #20, in the conversation. Diagnostic implementation is now authorized; the original proposed text below is preserved. Completed evidence is in [README.md](README.md).
+
 **Awaiting lead approval. Planning only; no diagnostics or implementation have begun.**
 
 The lead asks whether the existing Ridge models' average underprediction is widespread or concentrated, when it changes, and when forecasts become unreliable. This plan proposes descriptive tests of the saved v1.0 forecasts, not a correction, new model or validated reliability alarm. Methods below are AI recommendations; the research objective and restrictions are [human decisions](../DECISIONS.md#d013--2026-12-06--request-a-forecast-bias-diagnostic-plan).
