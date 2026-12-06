@@ -2,6 +2,8 @@
 
 **Release:** v1.0.0 · November 10, 2026
 
+Historical release record: deployment status below describes the release candidate. See the [current README](README.md#current-deployment-references) and [v1.1 presentation notes](RELEASE_NOTES_v1.1.md) for the supplied live link and current `main` launch references. The original v1.0 findings and checks below are unchanged.
+
 ## What is included
 
 - Daily Stock Volatility Prediction and Model Failure Analysis, a **human-led research / AI-assisted implementation** project.
