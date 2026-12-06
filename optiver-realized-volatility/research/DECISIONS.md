@@ -329,3 +329,12 @@ The lead approved publishing the completed, bounded Project 002 study as **versi
 **Human direction:** shorten Project 002's public README, preserve the full detailed instructions in linked technical documentation, reduce repetition while retaining scientific limitations, and disclose on the homepage that average Ridge underprediction may influence RMSPE comparisons without attributing an unmeasured portion of improvement to bias. Keep the unimplemented technical audit accessible outside the central presentation.
 
 **Additional authorized review:** inspect Project 001's draft PR for safe-merge requirements and inventory merged/open/potentially obsolete branches. Do not merge that PR or delete branches. Work on a new documentation branch and draft PR, run documentation/link checks, and do not merge automatically. Preserve deployment, paths, models, saved results, research and the reserved period. This is presentation/maintenance work before D013, not approval to begin audit experiments, retrain or evaluate 2016–2018.
+
+
+## D013 — 2026-12-06 — Request a forecast-bias diagnostic plan
+
+**Human objective:** understand the existing Ridge models' average underprediction and identify conditions associated with unreliable forecasts, starting with saved v1.0 predictions and training records. Investigate stock concentration, quarter/market variation, extreme outcomes, inputs beyond historical training ranges and relationships with RMSPE/MAE/RMSE. Distinguish prediction-time conditions from retrospective outcome analysis; account for overlapping observations and shared shocks.
+
+**Authorization at this checkpoint:** prepare a concise diagnostic plan for approval, using a separate research branch with milestone-based progress updates. Do not begin implementation until the lead approves the plan. No retraining, recalibration, metric changes, new benchmark, deployment alteration or automatic merge. Preserve v1.0 results, frozen research and the reserved 2016–2018 period.
+
+**Status:** [the D013 plan](bias-D013/PLAN.md) contains AI-proposed methods and a training-range evidence limitation identified through code/provenance inspection. Its settings, fallback diagnostics and implementation are **not yet approved**. No new diagnostic result, cause of bias or human empirical interpretation is recorded here.
