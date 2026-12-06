@@ -16,6 +16,8 @@ Human-led research and AI-assisted software implementation, focused on reproduci
 
 Across **111,428 common stock-date observations and 482 stocks**, the stock-specific Ridge model recorded **0.5688 RMSPE**, versus **0.8774** for the historical baseline under conservative cleaning. Both learned models improved overall internal errors, but **both performed worse than the baseline on the highest-volatility outcomes**. These are historical internal findings, not live-market forecasting accuracy or investment performance.
 
+The Ridge models **underpredict volatility on average**. Because RMSPE gives greater weight to errors on low-volatility outcomes, that tendency may influence the comparison; the evidence does not quantify how much, if any, of the improvement is caused by bias.
+
 [Project summary and results chart](optiver-realized-volatility/README.md) · [Full results and retained failures](optiver-realized-volatility/research/forecast-D008/RESULTS.md) · [Human research decisions](optiver-realized-volatility/research/DECISIONS.md) · [Live historical-results dashboard](https://xvbzr4uzzp8.streamlit.app/)
 
 ## How the work is presented
