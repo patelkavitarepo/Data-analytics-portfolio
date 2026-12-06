@@ -322,3 +322,10 @@ The lead approved publishing the completed, bounded Project 002 study as **versi
 **Authorized implementation:** documentation changes on a new pull request, a safe folder-renaming recommendation without an actual rename or deployment interruption, and a separate technical audit **proposal** covering forecast bias, log-scale back-transformation, expanded Ridge regularization and an appropriate HAR-style benchmark. The lead has not selected or approved the proposed audit methods or numerical settings.
 
 **Preservation constraints:** no change to modeling code, forecasts, saved scores, cleaning policies, reserved 2016–2018 data or Project 001; retain frozen D001–D006 and human reasoning. No experiment implementation or retraining, live-app alteration, or automatic merge. Technical recommendations and documentation wording are AI assistance, not new human empirical interpretations.
+
+
+### D012 follow-up — 2026-12-06 — Recruiter documentation cleanup before D013
+
+**Human direction:** shorten Project 002's public README, preserve the full detailed instructions in linked technical documentation, reduce repetition while retaining scientific limitations, and disclose on the homepage that average Ridge underprediction may influence RMSPE comparisons without attributing an unmeasured portion of improvement to bias. Keep the unimplemented technical audit accessible outside the central presentation.
+
+**Additional authorized review:** inspect Project 001's draft PR for safe-merge requirements and inventory merged/open/potentially obsolete branches. Do not merge that PR or delete branches. Work on a new documentation branch and draft PR, run documentation/link checks, and do not merge automatically. Preserve deployment, paths, models, saved results, research and the reserved period. This is presentation/maintenance work before D013, not approval to begin audit experiments, retrain or evaluate 2016–2018.
