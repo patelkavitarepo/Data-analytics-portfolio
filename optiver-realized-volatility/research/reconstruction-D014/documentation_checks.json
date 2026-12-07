@@ -1,0 +1,10 @@
+{
+  "scope": "documentation, preserved repository files and recorded fingerprints only; no dataset or model execution",
+  "baseline_commit": "f3b84d9b4e6344264649776c445db5834e736d05",
+  "unchanged_existing_files": 247,
+  "append_only_logs": 2,
+  "local_document_links_checked": 7,
+  "original_fingerprints_rechecked": 7,
+  "diff_whitespace_check": true,
+  "scientific_experiments_run": false
+}
