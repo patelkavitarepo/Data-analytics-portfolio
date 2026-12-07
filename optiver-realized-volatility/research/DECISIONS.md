@@ -347,3 +347,12 @@ The lead approved publishing the completed, bounded Project 002 study as **versi
 **Explicit range fallback:** if exact historical training ranges cannot be verified, disclose the limitation and continue the remaining analyses without inventing values or downloading replacement data. Preserve v1.0 forecasts, models, cleaning and published results, frozen research, the live application and reserved 2016–2018. No retraining, recalibration, expanded grid, HAR or automatic merge. Correlation and error concentration are not causal proof.
 
 **Interpretation status:** present the completed empirical diagnostics first; the lead will develop an interpretation before any conclusions or model changes are recorded/proposed. No D013 human interpretation has yet been supplied. AI-generated descriptive tables and technical verification do not constitute the lead's scientific conclusions.
+
+
+## D014 — 2026-12-07 — Prioritize understanding systematic underprediction
+
+**Human priority:** understand why the Ridge models generally forecast too little volatility before investigating improvements targeted at extreme outcomes. Use completed D013 as starting evidence without repeating it unnecessarily. Investigate log fitting/exponentiation, regularization/alpha 100, and training-objective versus RMSPE-selection behavior. Separate mathematical properties, observed empirical relationships and hypotheses needing experiments; identify the smallest controlled tests and required records.
+
+**Authorization now:** prepare a concise D014 plan on a separate branch and draft PR for approval. Do not retrain or recalibrate yet. Preserve v1.0 models/predictions/results/cleaning and D013 evidence, the live app and reserved 2016–2018. After approval, use milestone reporting and reproducibility. The objective is understanding cause, not artificially improving headline scores. No merge is authorized.
+
+**Interpretation/approval boundary:** this direction is not a supplied human conclusion about D013's causes. The [D014 plan](underprediction-D014/PLAN.md) and its minimal experimental proposals are AI recommendations awaiting approval; no factor, new fit, model improvement or causal attribution is approved or reported as established.
