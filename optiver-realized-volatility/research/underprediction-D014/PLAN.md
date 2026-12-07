@@ -1,5 +1,7 @@
 # D014 — Systematic volatility underprediction: proposed research plan
 
+**Historical status:** the lead approved this plan in the conversation on 2026-12-07. The proposed text below is preserved. [Current evidence and blocked-probe report](README.md): four workflow milestones complete; empirical comparison milestone blocked by missing authenticated records.
+
 **Awaiting lead approval. Documentation/evidence review only; no new fit, calibration or experiment has run.**
 
 **Human priority:** understand systematic underprediction before attempting improvements aimed at extreme outcomes. [D013](../bias-D013/README.md) remains the starting evidence; its diagnostics will not be repeated. Mathematical derivations, the saved tuning evidence and limits of identification are in [MATH_AND_EVIDENCE.md](MATH_AND_EVIDENCE.md).

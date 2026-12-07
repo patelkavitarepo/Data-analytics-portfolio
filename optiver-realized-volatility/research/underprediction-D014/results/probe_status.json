@@ -1,0 +1,40 @@
+[
+  {
+    "probe": "H1",
+    "required": [
+      "original pre-2015 row-level alpha-100 OOF predictions/targets",
+      "original output-hash ledger, dates, maturity and sample provenance"
+    ],
+    "status": "blocked",
+    "executed": false,
+    "alternative_forecasts": 0,
+    "reason": "Required original records cannot be authenticated in this audit",
+    "may_substitute_2015_calibration": false,
+    "may_download_replacement_data": false
+  },
+  {
+    "probe": "H2",
+    "required": [
+      "exact original Q1 training matrices or sufficient cross-products",
+      "row identities/maturity, scalers, source/design/run provenance"
+    ],
+    "status": "blocked",
+    "executed": false,
+    "alternative_forecasts": 0,
+    "reason": "Required original records cannot be authenticated in this audit",
+    "may_substitute_2015_calibration": false,
+    "may_download_replacement_data": false
+  },
+  {
+    "probe": "H3",
+    "required": [
+      "same original pre-2015 OOF records and ledger as H1"
+    ],
+    "status": "blocked",
+    "executed": false,
+    "alternative_forecasts": 0,
+    "reason": "Required original records cannot be authenticated in this audit",
+    "may_substitute_2015_calibration": false,
+    "may_download_replacement_data": false
+  }
+]

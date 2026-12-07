@@ -1,0 +1,39 @@
+{
+  "scope": "attached workspace filenames and small hash-ledger schemas; no external storage",
+  "skipped": "Git internals, dependency environments, node_modules, symlink traversal",
+  "candidate_original_records": [],
+  "observed_output_ledgers": [
+    {
+      "path": "volatility-d013/optiver-realized-volatility/artifacts/bias-D013-final/output_hashes.json",
+      "lists_original_tuning_predictions": false,
+      "lists_original_fits": false,
+      "authenticated_original_run": false
+    },
+    {
+      "path": "volatility-d013/optiver-realized-volatility/research/bias-D013/results/output_hashes.json",
+      "lists_original_tuning_predictions": false,
+      "lists_original_fits": false,
+      "authenticated_original_run": false
+    },
+    {
+      "path": "volatility-d014/optiver-realized-volatility/artifacts/d014-audit-verified/output_hashes.json",
+      "lists_original_tuning_predictions": false,
+      "lists_original_fits": false,
+      "authenticated_original_run": false
+    },
+    {
+      "path": "volatility-d014/optiver-realized-volatility/research/bias-D013/results/output_hashes.json",
+      "lists_original_tuning_predictions": false,
+      "lists_original_fits": false,
+      "authenticated_original_run": false
+    },
+    {
+      "path": "volatility-d014/optiver-realized-volatility/research/underprediction-D014/results/output_hashes.json",
+      "lists_original_tuning_predictions": false,
+      "lists_original_fits": false,
+      "authenticated_original_run": false
+    }
+  ],
+  "uninspected_archives": [],
+  "training_or_archive_bodies_opened": false
+}

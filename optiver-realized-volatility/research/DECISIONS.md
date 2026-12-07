@@ -356,3 +356,12 @@ The lead approved publishing the completed, bounded Project 002 study as **versi
 **Authorization now:** prepare a concise D014 plan on a separate branch and draft PR for approval. Do not retrain or recalibrate yet. Preserve v1.0 models/predictions/results/cleaning and D013 evidence, the live app and reserved 2016–2018. After approval, use milestone reporting and reproducibility. The objective is understanding cause, not artificially improving headline scores. No merge is authorized.
 
 **Interpretation/approval boundary:** this direction is not a supplied human conclusion about D013's causes. The [D014 plan](underprediction-D014/PLAN.md) and its minimal experimental proposals are AI recommendations awaiting approval; no factor, new fit, model improvement or causal attribution is approved or reported as established.
+
+
+### D014 approval — 2026-12-07 — Run available audits; enforce probe feasibility
+
+**Human direction:** the lead approved PR #21's plan, including data-feasibility requirements, controlled comparisons and causal limits. Proceed with provenance/feasibility, mathematical/saved-record analyses and only those H1/H2/H3 probes whose original records can be authenticated. If records are missing, report the probe unresolved; do not manufacture inputs, download replacement data or substitute weaker evidence without separate approval.
+
+Preserve matching samples, chronological maturity, original metrics/uncertainty, v1.0 forecasts, D013 and the live app. Do not use 2015 outcomes to optimize experiments, combine alpha/scaling changes, access 2016–2018, infer a causal percentage from observed bias or treat score improvement as mechanism proof. D014 remains separate from unmerged D013; neither PR may merge automatically. Progress must distinguish completed feasibility from completed experiments. Present actual evidence for the lead's interpretation before scientific conclusions or production changes.
+
+**Interpretation status:** no human D014 interpretation or causal conclusion has yet been supplied. Blocked empirical probes are unresolved, not negative or null experimental findings.

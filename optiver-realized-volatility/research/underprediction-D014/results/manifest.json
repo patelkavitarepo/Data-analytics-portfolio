@@ -1,0 +1,22 @@
+{
+  "stage": "D014 available-evidence audit; controlled empirical probes blocked",
+  "code_sha256": "89f74e8c40970680c8087695ba4f3a0ba8f05f41fb909e42a8a16e63c548523a",
+  "plot_code_sha256": "de5c1af6c7f5e5fef29e17c456a9459ff4b6ef942ffeb0045f77e218de548f7e",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "bundle_fingerprint": "40aee76a9fdd5a159e891d87903d25da0a495ae966864049f37db85f60f2893c",
+  "D013_verification_reused": true,
+  "training_or_calibration_performed": false,
+  "alternative_predictions_created": 0,
+  "empirical_probes_completed": 0,
+  "empirical_probes_planned": 3,
+  "block_replicates": 1000,
+  "block_lengths": [
+    20,
+    60
+  ],
+  "seed": 8009,
+  "protected_period_loaded": false,
+  "original_inputs_unchanged": true
+}
