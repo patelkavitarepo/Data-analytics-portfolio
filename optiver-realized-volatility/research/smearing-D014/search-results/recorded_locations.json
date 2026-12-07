@@ -1,0 +1,18 @@
+[
+  {
+    "path": "/workspace/optiver-research",
+    "exists": false
+  },
+  {
+    "path": "/workspace/optiver-research/work",
+    "exists": false
+  },
+  {
+    "path": "/workspace/optiver-research/artifacts",
+    "exists": false
+  },
+  {
+    "path": "/workspace/optiver-research/artifacts/clean-D003-v1-final",
+    "exists": false
+  }
+]

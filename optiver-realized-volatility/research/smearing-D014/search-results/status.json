@@ -1,0 +1,23 @@
+{
+  "authenticated_cleaned_input_matches": {
+    "narrow.parquet": [],
+    "conservative.parquet": [],
+    "aligned_raw.parquet": []
+  },
+  "missing_cleaned_input_roles": [
+    "narrow.parquet",
+    "conservative.parquet",
+    "aligned_raw.parquet"
+  ],
+  "may_start_reproduction": false,
+  "experiment_status": "blocked",
+  "original_tuning_fits_authenticated": false,
+  "original_tuning_predictions_authenticated": false,
+  "pipeline_rerun": false,
+  "row_level_reproduction_match": null,
+  "six_score_reproduction_match": null,
+  "smearing_factors_calculated": false,
+  "metric_changes": null,
+  "fallback_usage": null,
+  "cause_or_score_direction_assumed": false
+}
