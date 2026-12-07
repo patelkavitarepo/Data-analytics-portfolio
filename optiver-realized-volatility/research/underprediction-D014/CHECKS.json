@@ -1,0 +1,53 @@
+{
+  "local_tests_passed": 13,
+  "local_test_elapsed_seconds": 0.35,
+  "python": "3.12.14",
+  "pytest": "8.4.2",
+  "local_markdown_links": 29,
+  "unchanged_original_and_D013_tracked_blobs": 216,
+  "old_research_log_prefixes_preserved": true,
+  "output_and_source_hashes_verified": true,
+  "independent_summary_records_verified": 40,
+  "maximum_scalar_difference": 0.0,
+  "reproducible_unchanged_numeric_chart_outputs": 6,
+  "milestones": [
+    {
+      "id": 1,
+      "name": "provenance and feasibility",
+      "status": "complete"
+    },
+    {
+      "id": 2,
+      "name": "mathematical and saved-record audit",
+      "status": "complete"
+    },
+    {
+      "id": 3,
+      "name": "controlled-probe contracts and feasibility disposition",
+      "status": "complete"
+    },
+    {
+      "id": 4,
+      "name": "new controlled empirical comparisons",
+      "status": "blocked"
+    },
+    {
+      "id": 5,
+      "name": "reproducible evidence report and checks",
+      "status": "complete"
+    }
+  ],
+  "workflow_complete": 4,
+  "workflow_total": 5,
+  "workflow_percent": 80,
+  "feasibility_assessed": 3,
+  "feasibility_total": 3,
+  "empirical_probes_complete": 0,
+  "empirical_probes_total": 3,
+  "empirical_probe_percent": 0,
+  "human_interpretation": "pending",
+  "causal_percentage_attribution": false,
+  "production_model_changes_proposed": false,
+  "training_or_calibration_performed": false,
+  "protected_period_loaded": false
+}

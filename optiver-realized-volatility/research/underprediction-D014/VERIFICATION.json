@@ -1,0 +1,13 @@
+{
+  "saved_fit_summary_records_independently_verified": 40,
+  "maximum_scalar_difference": 0.0,
+  "original_tuning_rows_verified": 8,
+  "selector_results_verified": 6,
+  "original_input_and_output_hashes_verified": true,
+  "empirical_probes_completed": 0,
+  "authenticated_new_training_histories": 0,
+  "training_or_calibration_performed": false,
+  "protected_period_loaded": false,
+  "causal_fraction_estimated": false,
+  "verifier_sha256": "439c2975be908344ac92f7eba778e9ffa7f9b4b08d66f448fdd8bdd00a01547c"
+}
