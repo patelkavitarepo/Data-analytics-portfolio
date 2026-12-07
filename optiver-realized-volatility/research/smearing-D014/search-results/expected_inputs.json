@@ -1,0 +1,10 @@
+{
+  "cleaned_inputs": {
+    "narrow.parquet": "4e08ad4915f8807e40a7fb778293065e976ae161a4421e6d47e5e7e23fde980a",
+    "conservative.parquet": "9b27d4cf7d05ea95b5f209f5397207946267d07cba2ea596fddbce7208d503c9",
+    "aligned_raw.parquet": "b66c58eebca3fdf1cae1c0ac6cbbe131376cc988ffc82a0f1d1461e7a1e3adde"
+  },
+  "original_source_sha256": "6aea253cd19de60b568143991aaf1fa482456565c389205658d236e595e716cf",
+  "original_cleaning_source_sha256": "6aea253cd19de60b568143991aaf1fa482456565c389205658d236e595e716cf",
+  "source_csv_not_decoded": true
+}

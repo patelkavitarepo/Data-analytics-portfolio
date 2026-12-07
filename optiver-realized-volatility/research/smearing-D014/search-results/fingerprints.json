@@ -1,0 +1,44 @@
+[
+  {
+    "path": "research/cleaning-D003/manifest.json",
+    "expected": "2fc35138f88880be93e2ef75df3493c3770715b5218b5c70ce2d83221670358a",
+    "observed": "2fc35138f88880be93e2ef75df3493c3770715b5218b5c70ce2d83221670358a",
+    "matches": true
+  },
+  {
+    "path": "research/forecast-D008/design.json",
+    "expected": "1b2419751b9f74b745ae286fbd21878696ba5d200dc43ea92151d9af8248b3b5",
+    "observed": "1b2419751b9f74b745ae286fbd21878696ba5d200dc43ea92151d9af8248b3b5",
+    "matches": true
+  },
+  {
+    "path": "daily_study/forecast.py",
+    "expected": "d3dbf5876f5616a57f28acbe16a67799316c426fdd3ae7270947fa0b3a88df0a",
+    "observed": "d3dbf5876f5616a57f28acbe16a67799316c426fdd3ae7270947fa0b3a88df0a",
+    "matches": true
+  },
+  {
+    "path": "daily_study/forecast_analysis.py",
+    "expected": "eee6a4ba710851447e4de0594830423d032e5114a7d1d702d4605b7fb1e52050",
+    "observed": "eee6a4ba710851447e4de0594830423d032e5114a7d1d702d4605b7fb1e52050",
+    "matches": true
+  },
+  {
+    "path": "daily_study/clean.py",
+    "expected": "8cc79b9e18afa9f46a1a820a26dac0a95961be5cf328e5acf370ba469ba83036",
+    "observed": "8cc79b9e18afa9f46a1a820a26dac0a95961be5cf328e5acf370ba469ba83036",
+    "matches": true
+  },
+  {
+    "path": "daily_study/targets.py",
+    "expected": "865da92e855baaffdf255d3e106edf0938f44f759567ed6c09b8d2b5508ef14c",
+    "observed": "865da92e855baaffdf255d3e106edf0938f44f759567ed6c09b8d2b5508ef14c",
+    "matches": true
+  },
+  {
+    "path": "research/daily-quality/evidence.json",
+    "expected": "407ccd9b550a5adeaae7591427e3bdfb2d0aba536b473d8215490d337962b783",
+    "observed": "407ccd9b550a5adeaae7591427e3bdfb2d0aba536b473d8215490d337962b783",
+    "matches": true
+  }
+]

@@ -1,0 +1,521 @@
+{
+  "roots": [
+    "/workspace",
+    "/tmp"
+  ],
+  "candidates": [
+    {
+      "path": "/workspace/Data-analytics-portfolio/optiver-realized-volatility/research/forecast-D008/results/conservative_evaluation_returns.parquet",
+      "basename": "conservative_evaluation_returns.parquet",
+      "bytes": 1063710,
+      "sha256": "7056f341f3ec55b09b8540b68940c2486cf32ed5be9375425986865d25cac612",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/Data-analytics-portfolio/optiver-realized-volatility/research/forecast-D008/results/evaluation_fits.parquet",
+      "basename": "evaluation_fits.parquet",
+      "bytes": 1472464,
+      "sha256": "300e278faab7fa29bf5b9132f9f8a2b8d106e8c83fe5076312c2cf716b8e8bc2",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/Data-analytics-portfolio/optiver-realized-volatility/research/forecast-D008/results/narrow_evaluation_returns.parquet",
+      "basename": "narrow_evaluation_returns.parquet",
+      "bytes": 1063738,
+      "sha256": "705dd716f654cf9d7d845599dbc41adb0cc97dc72ad283d9cf3277843a0d6531",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/Data-analytics-portfolio/optiver-realized-volatility/research/forecast-D008/results/predictions.parquet",
+      "basename": "predictions.parquet",
+      "bytes": 20952278,
+      "sha256": "e16fbe2d8041e5f9fc73618e98d120bb2a25ea371c5034f2c94fefbc31ba61c9",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/Data-analytics-portfolio/optiver-realized-volatility/research/forecast-D008/results/stock_scores.parquet",
+      "basename": "stock_scores.parquet",
+      "bytes": 79185,
+      "sha256": "3e82e41eca18096bca29766eabd5fd3e42ac8073af9ef0faf275771fa4f4224b",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/portfolio-recruiter-cleanup/optiver-realized-volatility/research/forecast-D008/results/conservative_evaluation_returns.parquet",
+      "basename": "conservative_evaluation_returns.parquet",
+      "bytes": 1063710,
+      "sha256": "7056f341f3ec55b09b8540b68940c2486cf32ed5be9375425986865d25cac612",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/portfolio-recruiter-cleanup/optiver-realized-volatility/research/forecast-D008/results/evaluation_fits.parquet",
+      "basename": "evaluation_fits.parquet",
+      "bytes": 1472464,
+      "sha256": "300e278faab7fa29bf5b9132f9f8a2b8d106e8c83fe5076312c2cf716b8e8bc2",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/portfolio-recruiter-cleanup/optiver-realized-volatility/research/forecast-D008/results/narrow_evaluation_returns.parquet",
+      "basename": "narrow_evaluation_returns.parquet",
+      "bytes": 1063738,
+      "sha256": "705dd716f654cf9d7d845599dbc41adb0cc97dc72ad283d9cf3277843a0d6531",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/portfolio-recruiter-cleanup/optiver-realized-volatility/research/forecast-D008/results/predictions.parquet",
+      "basename": "predictions.parquet",
+      "bytes": 20952278,
+      "sha256": "e16fbe2d8041e5f9fc73618e98d120bb2a25ea371c5034f2c94fefbc31ba61c9",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/portfolio-recruiter-cleanup/optiver-realized-volatility/research/forecast-D008/results/stock_scores.parquet",
+      "basename": "stock_scores.parquet",
+      "bytes": 79185,
+      "sha256": "3e82e41eca18096bca29766eabd5fd3e42ac8073af9ef0faf275771fa4f4224b",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/portfolio-v11/optiver-realized-volatility/research/forecast-D008/results/conservative_evaluation_returns.parquet",
+      "basename": "conservative_evaluation_returns.parquet",
+      "bytes": 1063710,
+      "sha256": "7056f341f3ec55b09b8540b68940c2486cf32ed5be9375425986865d25cac612",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/portfolio-v11/optiver-realized-volatility/research/forecast-D008/results/evaluation_fits.parquet",
+      "basename": "evaluation_fits.parquet",
+      "bytes": 1472464,
+      "sha256": "300e278faab7fa29bf5b9132f9f8a2b8d106e8c83fe5076312c2cf716b8e8bc2",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/portfolio-v11/optiver-realized-volatility/research/forecast-D008/results/narrow_evaluation_returns.parquet",
+      "basename": "narrow_evaluation_returns.parquet",
+      "bytes": 1063738,
+      "sha256": "705dd716f654cf9d7d845599dbc41adb0cc97dc72ad283d9cf3277843a0d6531",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/portfolio-v11/optiver-realized-volatility/research/forecast-D008/results/predictions.parquet",
+      "basename": "predictions.parquet",
+      "bytes": 20952278,
+      "sha256": "e16fbe2d8041e5f9fc73618e98d120bb2a25ea371c5034f2c94fefbc31ba61c9",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/portfolio-v11/optiver-realized-volatility/research/forecast-D008/results/stock_scores.parquet",
+      "basename": "stock_scores.parquet",
+      "bytes": 79185,
+      "sha256": "3e82e41eca18096bca29766eabd5fd3e42ac8073af9ef0faf275771fa4f4224b",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d013/optiver-realized-volatility/artifacts/bias-D013-final/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 1564,
+      "sha256": "334f689c61bb0b0c94b74957d79ffc38a484855ca59fd8bb7b2d64101e066612",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/workspace/volatility-d013/optiver-realized-volatility/research/bias-D013/results/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 1564,
+      "sha256": "334f689c61bb0b0c94b74957d79ffc38a484855ca59fd8bb7b2d64101e066612",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/workspace/volatility-d013/optiver-realized-volatility/research/forecast-D008/results/conservative_evaluation_returns.parquet",
+      "basename": "conservative_evaluation_returns.parquet",
+      "bytes": 1063710,
+      "sha256": "7056f341f3ec55b09b8540b68940c2486cf32ed5be9375425986865d25cac612",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d013/optiver-realized-volatility/research/forecast-D008/results/evaluation_fits.parquet",
+      "basename": "evaluation_fits.parquet",
+      "bytes": 1472464,
+      "sha256": "300e278faab7fa29bf5b9132f9f8a2b8d106e8c83fe5076312c2cf716b8e8bc2",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d013/optiver-realized-volatility/research/forecast-D008/results/narrow_evaluation_returns.parquet",
+      "basename": "narrow_evaluation_returns.parquet",
+      "bytes": 1063738,
+      "sha256": "705dd716f654cf9d7d845599dbc41adb0cc97dc72ad283d9cf3277843a0d6531",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d013/optiver-realized-volatility/research/forecast-D008/results/predictions.parquet",
+      "basename": "predictions.parquet",
+      "bytes": 20952278,
+      "sha256": "e16fbe2d8041e5f9fc73618e98d120bb2a25ea371c5034f2c94fefbc31ba61c9",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d013/optiver-realized-volatility/research/forecast-D008/results/stock_scores.parquet",
+      "basename": "stock_scores.parquet",
+      "bytes": 79185,
+      "sha256": "3e82e41eca18096bca29766eabd5fd3e42ac8073af9ef0faf275771fa4f4224b",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d014/optiver-realized-volatility/artifacts/d014-audit-final/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 1016,
+      "sha256": "f26b859512b8beef7ff53f0ddb1d4689c720a3c614fcbe8fa1adca0e6d383742",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/workspace/volatility-d014/optiver-realized-volatility/artifacts/d014-audit-verified/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 1016,
+      "sha256": "d0bb08374774bb71eed7eedcc8fb8d148b21967964587a49e790bdf6cb632750",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/workspace/volatility-d014/optiver-realized-volatility/research/bias-D013/results/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 1564,
+      "sha256": "334f689c61bb0b0c94b74957d79ffc38a484855ca59fd8bb7b2d64101e066612",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/workspace/volatility-d014/optiver-realized-volatility/research/forecast-D008/results/conservative_evaluation_returns.parquet",
+      "basename": "conservative_evaluation_returns.parquet",
+      "bytes": 1063710,
+      "sha256": "7056f341f3ec55b09b8540b68940c2486cf32ed5be9375425986865d25cac612",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d014/optiver-realized-volatility/research/forecast-D008/results/evaluation_fits.parquet",
+      "basename": "evaluation_fits.parquet",
+      "bytes": 1472464,
+      "sha256": "300e278faab7fa29bf5b9132f9f8a2b8d106e8c83fe5076312c2cf716b8e8bc2",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d014/optiver-realized-volatility/research/forecast-D008/results/narrow_evaluation_returns.parquet",
+      "basename": "narrow_evaluation_returns.parquet",
+      "bytes": 1063738,
+      "sha256": "705dd716f654cf9d7d845599dbc41adb0cc97dc72ad283d9cf3277843a0d6531",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d014/optiver-realized-volatility/research/forecast-D008/results/predictions.parquet",
+      "basename": "predictions.parquet",
+      "bytes": 20952278,
+      "sha256": "e16fbe2d8041e5f9fc73618e98d120bb2a25ea371c5034f2c94fefbc31ba61c9",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d014/optiver-realized-volatility/research/forecast-D008/results/stock_scores.parquet",
+      "basename": "stock_scores.parquet",
+      "bytes": 79185,
+      "sha256": "3e82e41eca18096bca29766eabd5fd3e42ac8073af9ef0faf275771fa4f4224b",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-d014/optiver-realized-volatility/research/underprediction-D014/results/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 1016,
+      "sha256": "f26b859512b8beef7ff53f0ddb1d4689c720a3c614fcbe8fa1adca0e6d383742",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/workspace/volatility-smearing/optiver-realized-volatility/research/bias-D013/results/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 1564,
+      "sha256": "334f689c61bb0b0c94b74957d79ffc38a484855ca59fd8bb7b2d64101e066612",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/workspace/volatility-smearing/optiver-realized-volatility/research/forecast-D008/results/conservative_evaluation_returns.parquet",
+      "basename": "conservative_evaluation_returns.parquet",
+      "bytes": 1063710,
+      "sha256": "7056f341f3ec55b09b8540b68940c2486cf32ed5be9375425986865d25cac612",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-smearing/optiver-realized-volatility/research/forecast-D008/results/evaluation_fits.parquet",
+      "basename": "evaluation_fits.parquet",
+      "bytes": 1472464,
+      "sha256": "300e278faab7fa29bf5b9132f9f8a2b8d106e8c83fe5076312c2cf716b8e8bc2",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-smearing/optiver-realized-volatility/research/forecast-D008/results/narrow_evaluation_returns.parquet",
+      "basename": "narrow_evaluation_returns.parquet",
+      "bytes": 1063738,
+      "sha256": "705dd716f654cf9d7d845599dbc41adb0cc97dc72ad283d9cf3277843a0d6531",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-smearing/optiver-realized-volatility/research/forecast-D008/results/predictions.parquet",
+      "basename": "predictions.parquet",
+      "bytes": 20952278,
+      "sha256": "e16fbe2d8041e5f9fc73618e98d120bb2a25ea371c5034f2c94fefbc31ba61c9",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-smearing/optiver-realized-volatility/research/forecast-D008/results/stock_scores.parquet",
+      "basename": "stock_scores.parquet",
+      "bytes": 79185,
+      "sha256": "3e82e41eca18096bca29766eabd5fd3e42ac8073af9ef0faf275771fa4f4224b",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/workspace/volatility-smearing/optiver-realized-volatility/research/underprediction-D014/results/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 1016,
+      "sha256": "f26b859512b8beef7ff53f0ddb1d4689c720a3c614fcbe8fa1adca0e6d383742",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": false,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/tmp/pytest-of-agent/pytest-3/test_filename_discovery_does_n0/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 54,
+      "sha256": "464b81acad164089d365f86db4bb4dc0bb980ef549536f65f95060561f90a2a7",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": true,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/tmp/pytest-of-agent/pytest-3/test_filename_discovery_does_n0/tuning_predictions.parquet",
+      "basename": "tuning_predictions.parquet",
+      "bytes": 27,
+      "sha256": "abd0514a60107340f2d979564f111919ee1a038b5459087410c024721a068ebc",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": true,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/tmp/pytest-of-agent/pytest-3/test_inventory_does_not_open_t0/fits.parquet",
+      "basename": "fits.parquet",
+      "bytes": 17,
+      "sha256": "ab94ec319d9f7574e41c10b15b3fdfeb39cf322877ec00d5b269c15c853c7b7a",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": true,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/tmp/pytest-of-agent/pytest-4/test_filename_discovery_does_n0/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 54,
+      "sha256": "464b81acad164089d365f86db4bb4dc0bb980ef549536f65f95060561f90a2a7",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": true,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/tmp/pytest-of-agent/pytest-4/test_filename_discovery_does_n0/tuning_predictions.parquet",
+      "basename": "tuning_predictions.parquet",
+      "bytes": 27,
+      "sha256": "abd0514a60107340f2d979564f111919ee1a038b5459087410c024721a068ebc",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": true,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/tmp/pytest-of-agent/pytest-4/test_inventory_does_not_open_t0/fits.parquet",
+      "basename": "fits.parquet",
+      "bytes": 17,
+      "sha256": "ab94ec319d9f7574e41c10b15b3fdfeb39cf322877ec00d5b269c15c853c7b7a",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": true,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/tmp/pytest-of-agent/pytest-5/test_filename_discovery_does_n0/output_hashes.json",
+      "basename": "output_hashes.json",
+      "bytes": 54,
+      "sha256": "464b81acad164089d365f86db4bb4dc0bb980ef549536f65f95060561f90a2a7",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": true,
+      "row_values_decoded": false,
+      "ledger_classification": "not the required original cleaning/forecast ledger"
+    },
+    {
+      "path": "/tmp/pytest-of-agent/pytest-5/test_filename_discovery_does_n0/tuning_predictions.parquet",
+      "basename": "tuning_predictions.parquet",
+      "bytes": 27,
+      "sha256": "abd0514a60107340f2d979564f111919ee1a038b5459087410c024721a068ebc",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": true,
+      "row_values_decoded": false
+    },
+    {
+      "path": "/tmp/pytest-of-agent/pytest-5/test_inventory_does_not_open_t0/fits.parquet",
+      "basename": "fits.parquet",
+      "bytes": 17,
+      "sha256": "ab94ec319d9f7574e41c10b15b3fdfeb39cf322877ec00d5b269c15c853c7b7a",
+      "matches_cleaned_input_role": null,
+      "is_test_fixture_path": true,
+      "row_values_decoded": false
+    }
+  ],
+  "search_errors": [],
+  "deliberately_excluded": [
+    {
+      "path": "/tmp/codex-daemon-1000",
+      "reason": "unrelated inaccessible runtime directory"
+    },
+    {
+      "path": "/tmp/codex-github-operations-1760ab87edeaf4fda74b38a0569503bdcbd2cfdd8969d810f49291b59fc2080f",
+      "reason": "Git service scratch; top-level metadata only"
+    },
+    {
+      "path": "/tmp/codex-github-operations-36d283c8e0e8e54032d8936a3ac97e213367b667cbdab0b539a9a5523db22bd5",
+      "reason": "Git service scratch; top-level metadata only"
+    },
+    {
+      "path": "/tmp/codex-github-operations-44b0e4ce78178922ad9c68c8cd5206bf9f490861dac7fb84eb813762ba735448",
+      "reason": "Git service scratch; top-level metadata only"
+    },
+    {
+      "path": "/tmp/codex-github-operations-7138fb66abc9c8e4a19ffeb31349a1a3ea1f789bd21af5630321ce14693f6c0a",
+      "reason": "Git service scratch; top-level metadata only"
+    },
+    {
+      "path": "/tmp/codex-github-operations-76cdc71567761e0c986e236b67ae86d339905bdd23ac15b204ed2105ee637ad8",
+      "reason": "Git service scratch; top-level metadata only"
+    },
+    {
+      "path": "/tmp/codex-github-operations-90edcf5a91d0614287263d8643b4b40914e0589ee324b02fa6e93a952ce27bec",
+      "reason": "Git service scratch; top-level metadata only"
+    },
+    {
+      "path": "/tmp/codex-github-operations-b7f91392cd15e633ba644535e9f64a878a4cf7c5e6d44124f8fd4901e9852cb6",
+      "reason": "Git service scratch; top-level metadata only"
+    },
+    {
+      "path": "/tmp/codex-github-operations-d0f2e41d50e8c166d8e1cf0fd62aee356b580637a56da566ffb5203696dfffa4",
+      "reason": "Git service scratch; top-level metadata only"
+    },
+    {
+      "path": "/tmp/codex-github-operations-ecea3f54fabd3bb7a2c534ede6c666adfe74d132448d628c562b88697797a285",
+      "reason": "Git service scratch; top-level metadata only"
+    },
+    {
+      "path": "/tmp/crssync-cRsaIC",
+      "reason": "unrelated inaccessible runtime directory"
+    },
+    {
+      "path": "/tmp/crssync-ifvYxp",
+      "reason": "unrelated inaccessible runtime directory"
+    }
+  ],
+  "uninspected_archive_paths": [
+    {
+      "path": "/workspace/Data-analytics-portfolio/optiver-realized-volatility/research/feasibility-D006/stock_support.csv.gz",
+      "body_opened": false
+    },
+    {
+      "path": "/workspace/portfolio-recruiter-cleanup/optiver-realized-volatility/research/feasibility-D006/stock_support.csv.gz",
+      "body_opened": false
+    },
+    {
+      "path": "/workspace/portfolio-v11/optiver-realized-volatility/research/feasibility-D006/stock_support.csv.gz",
+      "body_opened": false
+    },
+    {
+      "path": "/workspace/volatility-d013/optiver-realized-volatility/research/feasibility-D006/stock_support.csv.gz",
+      "body_opened": false
+    },
+    {
+      "path": "/workspace/volatility-d014/optiver-realized-volatility/research/feasibility-D006/stock_support.csv.gz",
+      "body_opened": false
+    },
+    {
+      "path": "/workspace/volatility-smearing/optiver-realized-volatility/research/feasibility-D006/stock_support.csv.gz",
+      "body_opened": false
+    }
+  ],
+  "parquet_or_csv_observations_decoded": false,
+  "network_used": false
+}

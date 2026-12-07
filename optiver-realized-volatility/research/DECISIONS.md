@@ -365,3 +365,10 @@ The lead approved publishing the completed, bounded Project 002 study as **versi
 Preserve matching samples, chronological maturity, original metrics/uncertainty, v1.0 forecasts, D013 and the live app. Do not use 2015 outcomes to optimize experiments, combine alpha/scaling changes, access 2016–2018, infer a causal percentage from observed bias or treat score improvement as mechanism proof. D014 remains separate from unmerged D013; neither PR may merge automatically. Progress must distinguish completed feasibility from completed experiments. Present actual evidence for the lead's interpretation before scientific conclusions or production changes.
 
 **Interpretation status:** no human D014 interpretation or causal conclusion has yet been supplied. Blocked empirical probes are unresolved, not negative or null experimental findings.
+
+
+### D014 follow-up — 2026-12-07 — Authenticate original inputs before reproduction/smearing
+
+**Human direction:** search the original research workspace/prior run outputs for authentic D003 cleaned inputs, D008 tuning predictions, training fits and original hash ledgers. If authentic inputs are available, verify source/design/cleaning/code fingerprints, rerun the unchanged v1.0 pipeline in a separate output, confirm six original headline scores and row-level 2015 forecasts, then estimate **per-stock** Duan factors exclusively from matured pre-2015 out-of-fold records. Compare unchanged/corrected forecasts on identical observations using bias/MAE/RMSE/RMSPE and report support, factors, fallbacks, changes and uncertainty without presuming their direction.
+
+This follow-up's per-stock request supersedes the earlier pooled-factor proposal for this experiment only. If originals cannot be authenticated, report blocked; do not invent data or call another reconstruction exact. No reserved-period observation access, original-result overwrite, live-app change or automatic merge. Keep a separate draft research PR and present verified evidence for human interpretation. No new scientific conclusion is supplied by this direction.
